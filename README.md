@@ -28,7 +28,7 @@
 ## 快速开始
 
 1. 打开模拟器并进入游戏，停在**「双人对决」大厅**界面（脚本从大厅开始自动识别并进入）。
-2. 双击运行 `PvZ2自动投降.exe`。
+2. 从 [Releases](https://github.com/a1433224/PvZ2-Duel-AutoSurrender/releases/latest) 下载附件 `PvZ2.exe` 并双击运行（它就是打包好的 `PvZ2自动投降.exe`，仓库不进 exe，统一放在 Release 附件里）。
 3. 选择模式（功德模式 / 上分模式）；上分模式可调整等待时间（默认 40 秒）。
 4. 设置目标局数（0 表示无限循环）。
 5. 点击「开始自动投降」，程序会自动检测 ADB 连接并开始循环；随时可以点「停止」。
@@ -79,7 +79,7 @@ pyinstaller --noconfirm --clean --onefile --windowed --name PvZ2Auto ^
 ## 项目结构
 
 ```
-├─ PvZ2自动投降.exe   # 已打包的单文件程序（发布产物）
+├─ PvZ2自动投降.exe   # 已打包的单文件程序（发布产物，通过 Release 附件分发，附件名为 PvZ2.exe）
 ├─ auto_surrender.py  # 主程序：界面 + 主流程
 ├─ adb_discovery.py   # 自动检测 adb.exe 与模拟器连接
 ├─ pvzauto/           # adb 设备通信（截图 / 点击 / 设备解析）
