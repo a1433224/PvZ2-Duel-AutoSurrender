@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+# 打包产物通过 GitHub Releases 发布，不进 git 仓库
+*.exe
